@@ -9,11 +9,11 @@ Bu yükü azaltmanın en etkili yolu, müşteriye kendi bilgisine kendisinin ula
 1. Müşteri kendi hesabına giriş yapar; portal sizin alan adınızla çalışır.
 2. Faturalarını ve tekliflerini istediği zaman görüntüler.
 3. Faturasını online öder.
-4. Bir sorunu olduğunda destek talebini kendisi oluşturur; talep doğrudan sisteminize düşer.
+4. Bir sorunu olduğunda destek talebini kendisi oluşturur.
 
 Bunlara ek olarak sözleşme ve belge arşivi, servis randevu talepleri, bildirim tercihleri ve KVKK onay yönetimi de portalın içinde yer alıyor.
 
-Sonuç: Tekrarlayan sorular azalır, ödemeler hızlanır, ekip asıl işine odaklanır.
+Sonuç: Müşteri beklemeden bilgisine ulaşır, ödeme adımı kolaylaşır, ekip tekrar eden sorular yerine asıl işine odaklanır.
 
 Argist'i 14 gün ücretsiz deneyebilirsiniz, kredi kartı gerekmez: argist.com
 
