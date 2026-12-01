@@ -1,0 +1,23 @@
+"Abonelik modeli büyük şirketlere göre." KOBİ'lerde sık duyduğumuz bu düşünce, aslında bir mit.
+
+Abonelik denince akla çoğunlukla dijital platformlar geliyor. Oysa düzenli hizmet veren her işletme, hizmetini aylık ya da yıllık bir pakete dönüştürebilir:
+
+- Bir kuaför, düzenli müşterisine aylık bakım paketi sunabilir.
+- Bir oto servis, filo müşterisiyle yıllık bakım anlaşması yapabilir.
+- Bir spor salonu ya da eğitim merkezi zaten aylık üyelikle çalışır.
+
+Bu modelin işletmeye en büyük katkısı öngörülebilirlik: gelir her ay belli bir tarihte gelir, kapasite ve nakit planlaması kolaylaşır.
+
+Peki küçük işletmeler neden çekiniyor? Çoğu zaman sorun model değil, takip. Hangi müşterinin yenilemesi ne zaman, faturası kesildi mi, ödemesi geldi mi? Bunlar bir defterde ya da tabloda tutulduğunda müşteri sayısı arttıkça kontrol zorlaşıyor ve gözden kaçan her ödeme doğrudan gelir kaybına dönüşüyor.
+
+Argist Abonelik Yönetimi bu takibi otomatikleştiriyor:
+
+1. Her aboneliğin yenileme gününü takip eder.
+2. Faturayı zamanında, otomatik olarak keser.
+3. Geciken ödemeler için hatırlatma gönderir.
+
+Böylece abonelik modelinin getirdiği düzenli gelirden, takip yükünü üstlenmeden yararlanabilirsiniz.
+
+Sizin işletmenizde aylık pakete dönüştürülebilecek bir hizmet var mı?
+
+Argist'i 14 gün ücretsiz deneyebilirsiniz, kredi kartı gerekmez: argist.com
