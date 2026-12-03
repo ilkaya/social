@@ -1,6 +1,6 @@
 Gün sonu kasa sayımında 850 TL fark çıktığını düşünün. İlk soru hep aynıdır: Kim aldı, ne için aldı?
 
-Birden fazla çalışanın aynı kasa defterine yazdığı işletmelerde bu farkın sebebi çoğu zaman kötü niyet değil, eksik kayıttır. Gün içinde malzeme için 350 TL, bir tedarikçi ödemesi için 500 TL kasadan çıkar; ama kimin, hangi amaçla aldığı not edilmez. Akşam hesap tutmaz, ertesi gün saatler hatırlamaya gider.
+Birden fazla çalışanın aynı kasa defterine yazdığı işletmelerde bu farkın arkasında çoğu zaman eksik bir kayıt vardır. Gün içinde malzeme için 350 TL, bir tedarikçi ödemesi için 500 TL kasadan çıkar; ama kimin, hangi amaçla aldığı not edilmez. Akşam hesap tutmaz, ertesi gün saatler hatırlamaya gider.
 
 Örnek tablo şöyle:
 Beklenen kasa: 12.400 TL
