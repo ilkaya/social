@@ -1,0 +1,21 @@
+Gün sonu kasa sayımında 850 TL fark çıktığını düşünün. İlk soru hep aynıdır: Kim aldı, ne için aldı?
+
+Birden fazla çalışanın aynı kasa defterine yazdığı işletmelerde bu farkın sebebi çoğu zaman kötü niyet değil, eksik kayıttır. Gün içinde malzeme için 350 TL, bir tedarikçi ödemesi için 500 TL kasadan çıkar; ama kimin, hangi amaçla aldığı not edilmez. Akşam hesap tutmaz, ertesi gün saatler hatırlamaya gider.
+
+Örnek tablo şöyle:
+Beklenen kasa: 12.400 TL
+Sayılan kasa: 11.550 TL
+Fark: 850 TL
+
+Argist Kasa Defteri bu soruyu baştan ortadan kaldırmak için tasarlandı:
+
+- Her kasa hareketi, işlemi yapan personelin adıyla kaydedilir.
+- Her işleme benzersiz bir işlem numarası atanır; ödeme ve iadeler bu numarayla izlenir.
+- İşlemler kategori ve etiketle gruplanır; gider türüne göre filtrelenir.
+- Günlük kapanış, haftalık özet ve aylık gelir-gider raporu tek tıkla PDF veya Excel olarak alınır.
+
+Sonuç: gün sonunda "kim aldı?" diye sormak yerine kaydı açıp bakarsınız.
+
+Argist'i 14 gün ücretsiz deneyebilirsiniz; kredi kartı gerekmez. argist.com
+
+Not: Örnekteki tutarlar temsilidir.
