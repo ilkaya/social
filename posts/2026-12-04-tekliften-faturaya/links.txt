@@ -1,3 +1,4 @@
 Instagram: https://www.instagram.com/p/DghGi4ajWwv/
 Instagram media id: 18134940541744974
-LinkedIn: paylaşılamadı (Zapier "Could not find entity", commit ve main URL ile 2 deneme) – elle paylaşılacak; metin linkedin.txt, görsel 01.png
+LinkedIn: Zapier iki denemede de "Could not find entity" hatası döndürdü. Kullanıcının bildirdiğine göre bu hata gönderi oluştuktan sonra geliyor, yani gönderi büyük olasılıkla 2 kez paylaşıldı. Fazla olan kopya LinkedIn'den silinmeli; elle tekrar paylaşılmamalı.
+LinkedIn için tüm sayfalar (belge/PDF): carousel.pdf
