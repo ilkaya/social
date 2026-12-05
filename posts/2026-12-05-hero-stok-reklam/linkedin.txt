@@ -1,0 +1,16 @@
+Stok bitti, satış kaçtı.
+
+Perakende ve toptan satış yapan birçok işletmede bir ürünün bittiği, müşteri onu istediğinde fark ediliyor. Kaybedilen yalnızca o satış değil; müşteri bir sonraki alışverişinde başka bir yeri de deneyebiliyor.
+
+Argist Stok Yönetimi bu durumu önceden görünür kılmak için tasarlandı:
+
+- Stok seviyeleri anlık olarak takip edilir.
+- Her ürün için bir kritik stok limiti belirlenir. Stok bu limitin altına düştüğünde e-posta ile uyarı gönderilir, ürün listelerde turuncu etiketle işaretlenir.
+- Barkod okutarak hızlı satış yapılır, birden fazla depo tek panelden yönetilir.
+- Depoda sayım sürerken canlı rapor telefondan izlenebilir.
+
+Uyarı yalnızca elle yapılan stok hareketlerinde değil; satış faturasına ürün eklendiğinde, e-mağazadan satış yapıldığında veya bir teklif satışa dönüştürüldüğünde de devreye girer.
+
+Argist paketleri aylık 370 TL'den başlıyor. 14 gün ücretsiz deneyebilirsiniz, kredi kartı gerekmez: argist.com
+
+Siz işletmenizde kritik stok seviyesini bugün nasıl takip ediyorsunuz?
