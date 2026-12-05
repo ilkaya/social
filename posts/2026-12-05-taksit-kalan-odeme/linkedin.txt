@@ -1,0 +1,19 @@
+Taksitli satış, küçük işletmeler için hem müşteri kazandıran hem de en çok takip yükü yaratan satış türlerinden biri.
+
+Bir örnekle düşünelim: 24.000 TL'lik bir satışı üç eşit taksitle yaptınız. İlk taksit 15 Kasım'da geldi. İkinci taksitin vadesi 15 Aralık, üçüncüsü 15 Ocak. Bu tek bir satış için sorun değil; ama aynı anda on beş müşterinin taksiti açıksa, hangi ödemenin geldiğini ve hangisinin geciktiğini hatırlamak bir iş yüküne dönüşür. Takip çoğu işletmede bir deftere, bir tabloya ya da yazışmalara dağılır. Sonuç: geciken ödemeler geç fark edilir, nakit akışı tahmin edilemez hale gelir.
+
+Bu süreci düzene sokmak için üç basit alışkanlık yeterli:
+
+1. Her satışı bir müşteri kaydına bağlayın. Böylece bir müşterinin tüm satışlarını ve açık bakiyelerini tek yerden görürsünüz.
+
+2. Taksitleri satış anında, vade tarihleriyle birlikte kayda geçirin. Sonradan hatırlamaya bırakılan bilgi eksik kalır.
+
+3. Kalan tutarı ayrı bir listede değil, satış kaydının kendisinde takip edin. Hangi taksit ödendi, hangisi bekliyor; tek bakışta görünsün.
+
+Argist Satış Yönetimi'nde satışların ödeme durumunu, kalan tutarları ve taksitli ödemelerin vade tarihlerini anında görebilirsiniz. Satış makbuzunu PDF olarak oluşturup müşterinize tek tıkla gönderebilir, isterseniz logonuzla A4 olarak yazdırabilirsiniz.
+
+Argist'i 14 gün ücretsiz deneyebilirsiniz, kredi kartı gerekmez: argist.com
+
+Not: Örnekteki tutarlar temsilidir.
+
+Sizin işletmenizde taksitli satışların takibi bugün nasıl yapılıyor?
