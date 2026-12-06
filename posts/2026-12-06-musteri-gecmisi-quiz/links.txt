@@ -1,0 +1,5 @@
+LinkedIn: https://www.linkedin.com/feed/update/urn:li:share:7535237026447785984/
+Instagram: yayınlanamadı (Zapier "Video is still processing", 2 deneme) – elle paylaşılacak
+Facebook: Zapier'de Facebook Pages bağlantısı yok
+Reel: https://raw.githubusercontent.com/ilkaya/social/a08199ed0705c704ce4c38fc3e39ca30491f210d/posts/2026-12-06-musteri-gecmisi-quiz/reel.mp4
+Kapak: https://raw.githubusercontent.com/ilkaya/social/a08199ed0705c704ce4c38fc3e39ca30491f210d/posts/2026-12-06-musteri-gecmisi-quiz/kapak.png
