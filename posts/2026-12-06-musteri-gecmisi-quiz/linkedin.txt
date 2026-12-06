@@ -1,0 +1,13 @@
+Küçük bir test: Müşteriniz arıyor ve "Geçen ay sizden ne almıştım?" diye soruyor. Ekibiniz cevabı kaç saniyede veriyor?
+
+Pek çok KOBİ'de bu sorunun cevabı üç farklı yerde aranıyor: fatura klasörü, WhatsApp yazışmaları ve birinin hafızası. Sonuç tanıdık: "Kontrol edip sizi geri arayalım." Basit bir soru, müşteri için bekleme ve ekip için yarım kalan iş demek.
+
+Daha hızlı yol, müşteri bilgisini tek bir kartta toplamak. Argist'te her müşterinin satış, teklif ve fatura geçmişi aynı kartta görünür. Telefon, e-posta veya SMS ile yapılan görüşmeler karta kaydedilir; müşteriler etiketlenip gruplanabilir.
+
+Örnek: Bir toptancı, düzenli müşterisinden gelen aramada kartı açıyor; 28 Ekim'deki 9.200 TL'lik teklifin onaylandığını ve 12 Kasım'da 4.850 TL'lik satışın faturalandığını aynı ekranda görüyor. Cevap aramanın ilk dakikasında veriliyor. \(Tutarlar örnektir.\)
+
+Argist'in paketleri aylık 370 TL'den başlıyor; 14 gün ücretsiz denenebiliyor, kredi kartı gerekmiyor.
+
+Sizin ekibinizde bu soru kaç saniyede cevaplanıyor?
+
+argist.com
