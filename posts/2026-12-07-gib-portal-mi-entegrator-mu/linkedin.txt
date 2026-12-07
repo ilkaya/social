@@ -1,0 +1,21 @@
+E-Arşiv faturada en sık sorulan sorulardan biri: GİB Portalı mı, özel entegratör mü?
+
+İkisi de yasal olarak geçerli bir yol. Fark, işletmenin günlük iş yüküne yansıyor.
+
+GİB e-Arşiv Portalı
+• Ücretsiz ve tarayıcı üzerinden çalışıyor; ek yazılım gerektirmiyor.
+• Toplu fatura kesme, otomasyon ve muhasebe ya da stok sistemleriyle entegrasyon sunmuyor.
+
+Özel entegratör ve bulut tabanlı sistemler
+• Otomatik fatura, raporlama, mobil erişim ve entegrasyon imkânı sağlıyor.
+• Bazı hizmetler ücretli olabiliyor.
+
+Argist blogundaki rehberin önerisi şöyle: yılda 500'ün altında fatura kesen, entegrasyon ihtiyacı olmayan yeni girişimler için portal yeterli olabilir. Günlük fatura sayısı yüksek olan, raporlama ve entegrasyon isteyen işletmeler için ise otomasyon uzun vadede daha verimli.
+
+Bir örnekle düşünelim: Her gün 40 sipariş kapatan bir e-ticaret işletmesi faturaları portalda tek tek keserse, bu iş her gün saatler alabilir. Toplu oluşturma ve otomatik e-posta gönderimiyle aynı iş birkaç dakikaya iner. \(Rakamlar örnektir.\)
+
+Argist'in E-Arşiv modülünde faturalar GİB'e otomatik gönderilir, toplu oluşturulabilir, müşteriye e-postayla iletilir ve XML ile PDF olarak 10 yıl arşivlenir. Modül Kurumsal pakette yer alıyor; paketler aylık 370 TL'den başlıyor ve 14 gün ücretsiz denenebiliyor.
+
+Rehberin tamamı: https://argist.com/blog/ozel-entegrator-mu-gib-portal-mi-e-arsiv-fatura-kesmenin-en-kolay-yolu
+
+Sizin işletmenizde e-Arşiv faturalar hangi yoldan kesiliyor?
