@@ -1,0 +1,3 @@
+Fotoğraf kullanılmadı: images.pexels.com ve images.unsplash.com bu çalışmada erişilemedi (proxy 000). Tasarım tipografi + temsili arayüz kartlarıyla üretildi.
+Özellik kaynakları: https://argist.com/en/modules/service-management , https://argist.com/randevu-yonetimi/ , https://argist.com/teknik-servis-yazilimi/
+Yazı tipi: Figtree (Google Fonts, OFL)

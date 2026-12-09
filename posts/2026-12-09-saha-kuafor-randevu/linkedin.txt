@@ -1,0 +1,16 @@
+Hizmet işletmelerinde en çok zaman kaybettiren şey çoğu zaman işin kendisi değil, işin etrafındaki koordinasyondur.
+
+Bir kuaför salonunu düşünelim. Randevu talepleri telefondan ve mesajdan gelir, hizmet fiyatları kişiden kişiye değişebilir, kullanılan boya ve bakım ürünleri ise ancak raf boşaldığında fark edilir. Her biri küçük bir aksaklık gibi görünse de gün sonunda kaçan randevu, yanlış fiyat ve plansız stok siparişi olarak geri döner.
+
+Argist'te aynı gün tek bir akışla ilerler:
+
+1. Randevu talebi: Müşteri, müşteri portalından servis randevu talebini kendisi oluşturur.
+2. Süreli hizmet kaydı: "Saç boyama, 90 dakika, 1.200 TL" gibi hizmetler bir kez tanımlanır; süre ve fiyat her satışta hazırdır.
+3. Satış ve stok: Hizmet satışa listeden eklenir; hizmete bağlanan ürünler stoktan otomatik düşer.
+
+Böylece salon sahibi randevu, hizmet, stok ve satışı ayrı defterlerde değil, tek ekranda görür. Aynı akış oto servis, klinik resepsiyonu veya teknik servis gibi randevuyla çalışan her işletmeye uyarlanabilir.
+
+Argist'i 14 gün ücretsiz deneyebilirsiniz; kredi kartı gerekmez. Paketler aylık 370 TL'den başlıyor.
+argist.com
+
+Not: Tutarlar örnektir, görsel temsilidir.
