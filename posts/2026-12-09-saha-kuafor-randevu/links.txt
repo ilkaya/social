@@ -1,0 +1,3 @@
+Instagram: https://www.instagram.com/p/Dgt-aDPFzin/
+LinkedIn: Zapier "Could not find entity" hatası döndürdü; gönderi büyük olasılıkla oluştu (tek deneme, tekrar denenmedi). Argist LinkedIn sayfasından kontrol edin.
+Facebook: Zapier'de Facebook Pages bağlantısı yok, paylaşılmadı.
