@@ -1,0 +1,26 @@
+Kasa sürecinizi 7 soruda puanlayın.
+
+Ay sonunda kasa kayıtları banka ekstresiyle tutmuyorsa sorun çoğu zaman dikkatsizlik değil, yöntemdir. Bilgi defterde, Excel'de ve akılda dağınık durduğunda fark kaçınılmaz oluyor.
+
+Her "evet" için bir puan verin:
+
+1. Tüm kasa ve banka hesaplarını tek ekranda görebiliyor musunuz?
+2. Günlük rapor, istediğiniz an hazır mı?
+3. Gelen her ödeme ilgili müşteriyle eşleşiyor mu?
+4. Dövizli işlemlerin TL karşılığı otomatik hesaplanıyor mu?
+5. Gelir ve giderler kategorilere ayrılıyor mu?
+6. Her işlemi kimin yaptığı kayıt altında mı?
+7. Kayıtlar bulutta ve yedekli olarak saklanıyor mu?
+
+0–2 puan: Süreç büyük ölçüde elle yürüyor ve riskli.
+3–5 puan: Yolun yarısındasınız.
+6–7 puan: Süreç sağlam yönetiliyor.
+
+Bir örnek: Üç kişinin çalıştığı bir mağazada kasadan kargo için 320 TL alınıyor, ama kimse not düşmüyor. Akşam fark çıkıyor ve yarım saat bunun nedeni aranıyor. Altıncı soruya "evet" diyen işletmede aynı durum tek bir kayda bakarak çözülüyor.
+
+Argist Kasa Defteri, bu süreci tek yerden yönetmenize yardımcı olur. Paketler aylık 370 TL'den başlıyor; 14 gün ücretsiz deneyebilirsiniz, kredi kartı gerekmiyor.
+
+Testin dayandığı rehber: https://argist.com/blog/kasa-programi-secerken-dikkat-edilmesi-gereken-7-ozellik
+
+Sizin puanınız kaç?
+

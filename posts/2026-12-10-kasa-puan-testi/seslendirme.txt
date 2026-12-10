@@ -1,0 +1,3 @@
+Kasan kaç puan alır? Yedi soru, her evet bir puan. Bir: Kasa ve banka hesaplarının hepsini tek ekranda görüyor musun? İki: Gün sonu raporun hazır mı? Üç: Gelen ödemenin hangi müşteriden geldiği belli mi? Dört: Dövizli ödemenin lira karşılığı otomatik hesaplanıyor mu? Beş: Gelir ve giderlerin kategorilere ayrılmış mı? Altı: Her işlemi kimin yaptığı kayıtlı mı? Yedi: Kayıtların bulutta, yedekli mi? Şimdi topla. İki puan ya da daha az: kasan riskte. Üç, dört veya beş: yolun yarısındasın. Altı ya da yedi: kasan sağlam. Eksiklerini Argist Kasa Defteri ile tamamla, on dört gün ücretsiz dene. Kaydet, puanını yoruma yaz.
+
+Ses: ElevenLabs Daniel (onwK4e9ZLuTAKqWW03F9), eleven_v4, tek parça, hızlandırma yok
