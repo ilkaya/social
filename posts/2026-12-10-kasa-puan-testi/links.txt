@@ -1,0 +1,4 @@
+Instagram: https://www.instagram.com/reel/DgwjXMTKFk0/  (1. denemede "Video is still processing", 2. denemede yayınlandı)
+LinkedIn: Zapier "Could not find entity" hatası döndürdü; gönderi büyük olasılıkla oluştu (tek deneme, tekrar denenmedi). Argist LinkedIn sayfasından kontrol edin.
+Facebook: paylaşılmadı (Zapier'de Facebook Pages bağlantısı yok)
+Yazı tipi: Rubik · Süre: 48,3 sn · Tür: blog bilgi videosu
