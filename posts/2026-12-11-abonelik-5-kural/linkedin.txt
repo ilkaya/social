@@ -1,0 +1,21 @@
+Abonelik modeline geçen KOBİ'lerin çoğu ürünü değil, süreci sonradan düşünüyor.
+
+Spor salonu üyeliği, aylık bakım anlaşması, yazılım lisansı, düzenli danışmanlık... Tekrarlayan gelir öngörülebilir nakit akışı demek. Ancak kurallar baştan konmazsa gelir, fark edilmeden kaçmaya başlıyor.
+
+Argist blogundaki "Abonelik modeline geçmek isteyenler için 10 ipucu" yazısından en çok işe yarayan 5 kural:
+
+1. Tek plan yerine 2-3 plan sunun. Başlangıç, Pro ve Kurumsal gibi bir yapı giriş engelini düşürür ve müşteriye büyüyebileceği bir üst paket bırakır.
+
+2. Yıllık ödemeyi indirimle teşvik edin. Peşin tahsil edilen yıllık ödeme nakit akışını rahatlatır; müşteri her ay "devam mı?" sorusunu sormaz.
+
+3. Tahsilatı otomatiğe bağlayın. Her ay tek tek hatırlatma mesajı göndermek hem ekibin zamanını alır hem de unutulmaya açıktır. Kartla otomatik tahsilat bu riski ortadan kaldırır.
+
+4. Yenilemeden önce hatırlatın. E-posta ve SMS ile önceden bilgilendirilen müşteri yenileme kararını bilinçli verir.
+
+5. MRR ve churn'ü düzenli izleyin. Aylık tekrarlayan gelirinizi ve ayrılan abone oranınızı bilmeden büyüme ile küçülmeyi ayırt etmek zordur.
+
+Argist Abonelik Yönetimi modülünde belirlenen günde otomatik tahsilat, haftalık, aylık veya yıllık otomatik faturalandırma ve SMS ile yenileme ve gecikme hatırlatmaları bulunuyor.
+
+Aylık 370 TL'den başlayan paketlerle 14 gün ücretsiz deneyebilirsiniz; kredi kartı gerekmez: argist.com
+
+Yazının tamamı: argist.com/blog/abonelik-modeli-ipuclari
