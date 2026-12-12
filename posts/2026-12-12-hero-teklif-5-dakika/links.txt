@@ -1,0 +1,3 @@
+Instagram: https://www.instagram.com/reel/Dg1tMEFxxwl/ (1. denemede "Video is still processing", 60 sn sonra kontrol, 2. denemede yayınlandı)
+LinkedIn: Zapier "Could not find entity" döndürdü; gönderi büyük olasılıkla oluştu (tek deneme, tekrar denenmedi)
+Facebook: Zapier'de Facebook Pages bağlantısı yok, paylaşılmadı
