@@ -1,0 +1,17 @@
+Bir fiyat teklifi kaç dakikanızı alıyor?
+
+Birçok KOBİ'de teklif hâlâ aynı döngüyle hazırlanıyor: önceki bir dosya kopyalanıyor, kalemler elle değiştiriliyor, KDV ve indirim hesap makinesiyle kontrol ediliyor, PDF'e çevrilip e-postayla gönderiliyor. Sonra teklifin açılıp açılmadığı bilinmiyor; onay gelince de aynı bilgiler faturaya bir kez daha yazılıyor.
+
+Argist Teklif Yönetimi bu adımları tek akışta topluyor:
+
+1. Ürün ve hizmetler önceden tanımlı; listeden seçip adedi girmeniz yeterli, müşteri bilgileri otomatik doluyor.
+2. KDV, indirim ve toplam tutar otomatik hesaplanıyor.
+3. Teklif logolu PDF olarak hazırlanıyor ve e-posta ya da SMS ile onaya gönderiliyor.
+4. Müşteri teklifi dijital olarak onaylıyor; yanıt gecikirse otomatik hatırlatma devreye giriyor, teklif durumu anlık izlenebiliyor.
+5. Onaylanan teklif tek tıkla faturaya dönüşüyor; aynı bilgiyi ikinci kez yazmak gerekmiyor.
+
+Örnek: 4 masa ve 4 koltuktan oluşan bir ofis teklifi; ara toplam 21.400 TL, yüzde 5 indirim ve yüzde 20 KDV ile 24.396 TL. Hesap sistemde kendiliğinden çıkıyor, teklif aynı gün müşteride oluyor. Tutarlar örnektir.
+
+Teklif yönetimi Argist'in Temel paketinde yer alıyor. Paketler aylık 370 TL'den başlıyor; 14 gün ücretsiz deneme için kredi kartı gerekmiyor.
+
+Detaylar ve ücretsiz deneme: argist.com
