@@ -1,0 +1,18 @@
+"Online satışa geçmek için önce bir site yaptırmamız lazım." KOBİ'lerde sık duyduğumuz bir cümle ve çoğu zaman satışı haftalarca erteleyen bir varsayım.
+
+Oysa bugün asıl ihtiyaç bir web projesi değil, satış sürecinin tek yerde toplanması: ürünü listelemek, siparişi almak, stoğu güncel tutmak ve ödemeyi tahsil etmek.
+
+Örnek: El yapımı seramik satan bir atölye düşünelim. Ürünler zaten stok kayıtlarında. Argist E-Mağaza ile:
+
+1. Mağaza 15 dakikada açılır; hazır alt alan adı ya da kendi alan adı kullanılabilir.
+2. Stoktaki ürün tek tıkla satışa konur; stokta yapılan fiyat ve vergi değişiklikleri mağazaya anında yansır.
+3. Sipariş geldiğinde ürün stoktan anında düşer; e-posta ve SMS bildirimi gelir.
+4. Kartla ödeme sanal POS ile alınır, sipariş tek tıkla e-Arşiv faturaya dönüştürülür.
+
+Böylece stok, sipariş ve kasa aynı panelde kalır; "bu ürün gerçekten var mı?" sorusu ortadan kalkar.
+
+E-Mağaza Argist Kurumsal pakette yer alır. Paketler aylık 370 TL'den başlıyor; 14 gün ücretsiz deneme, kredi kartı gerekmez: argist.com
+
+Sizin işletmenizde online siparişler bugün hangi kanaldan geliyor?
+
+Tutarlar örnektir, ekranlar temsilidir.
