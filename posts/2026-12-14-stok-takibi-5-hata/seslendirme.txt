@@ -1,0 +1,3 @@
+Ses: ElevenLabs Matilda (XrExE9yKIg1WjnnlVkGX), eleven_v4, tek seferde üretildi. Süre: 32,5 sn ses + 1,2 sn sessiz kapanış = 33,7 sn.
+
+Stok takibinde bu beş hatayı yapan çok. Bir: stoğu Excel'de elle tutmak. İki: sayımı sürekli ertelemek. Üç: minimum stok belirlememek. Dört: birden fazla depoyu tek listede yönetmek. Beş: maliyeti hiç izlememek. Argist'te satış ve faturayla stok kendiliğinden güncellenir, minimum stok uyarısı gelir, depolar tek panelde. Aylık üç yüz yetmiş liradan başlayan paketler, on dört gün ücretsiz. Kaydet, ekibinle paylaş.

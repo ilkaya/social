@@ -1,0 +1,22 @@
+Stok takibinde bu 5 hatayı yapan çok 📦
+
+Kendi işletmende hangileri var, bir bak:
+
+1️⃣ Stoğu Excel'de elle tutmak. Her satıştan sonra hücre güncellemek unutulur, sayılar gerçeği yansıtmaz.
+2️⃣ Sayımı sürekli ertelemek. Kayıtla raf arasındaki fark büyüdükçe bulmak zorlaşır.
+3️⃣ Minimum stok belirlememek. Ürünün bittiğini müşteri sorduğunda öğrenirsin.
+4️⃣ Birden fazla depoyu tek listede yönetmek. Hangi ürün nerede, kimse emin olamaz.
+5️⃣ Maliyeti hiç izlememek. Satış fiyatını bilip kârını bilmemek en pahalı hatadır.
+
+Argist Stok Takibi'nde satış ve faturayla stok kendiliğinden güncellenir, minimum stok uyarısı gelir, depolarını tek panelden yönetirsin.
+
+Aylık 370 TL'den başlayan paketler, 14 gün ücretsiz dene, kredi kartı gerekmez 👉 argist.com
+
+📌 Kaydet, stoğu birlikte tuttuğun ekip arkadaşına gönder.
+📖 Detaylar: argist.com/blog/stok-takip-programi-nedir-isletmeniz-icin-neden-vazgecilmez
+
+Sen bu 5 hatadan kaçını yapıyorsun? Yorumlarda yaz 👇
+
+(Tutarlar örnektir, ekranlar temsilidir.)
+
+#stoktakibi #stokyönetimi #depo #envanter #önmuhasebe #kobi #esnaf #küçükişletme #perakende #girişimcilik #işletmeyönetimi #dijitaldönüşüm #argist

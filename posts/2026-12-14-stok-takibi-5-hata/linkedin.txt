@@ -1,0 +1,19 @@
+Stok takibinde en sık görülen 5 hata ve her birinin işletmeye maliyeti.
+
+Stok farkları çoğu zaman tek büyük bir hatadan değil, küçük alışkanlıklardan doğar. Argist blogundaki rehberde öne çıkan beş hata şunlar:
+
+1. Stoğu Excel'de elle tutmak: Her satıştan sonra kaydı güncellemek kişiye bağlı kalır; yoğun günde ilk unutulan iş budur.
+2. Dönemsel sayımı ertelemek: Kayıt ile raf arasındaki fark büyüdükçe nedenini bulmak zorlaşır.
+3. Minimum stok seviyesi belirlememek: Ürünün bittiği, müşteri istediğinde fark edilir.
+4. Birden fazla depoyu tek listede yönetmek: Ürün sistemde görünür ama hangi depoda olduğu belirsizdir.
+5. Maliyeti izlememek: Satış fiyatı bilinir, ürün bazında kâr bilinmez.
+
+Bir örnek: İki noktadan satış yapan bir işletme, servis tabağını Excel'de 18 adet görüyor. Oysa 12'si merkez depoda, 6'sı mağazada; mağazadaki adetler de gün içinde satılmış. Müşteriye "var" denen ürün rafta yok.
+
+Argist Stok Takibi'nde satış ve faturayla stok kendiliğinden güncellenir, minimum stok seviyesinin altına düşen ürün için uyarı gelir, birden fazla depo tek panelden yönetilir ve stok hareketleri raporlanır.
+
+Paketler aylık 370 TL'den başlıyor; 14 gün ücretsiz deneyebilirsiniz, kredi kartı gerekmiyor.
+
+Rehberin tamamı: https://argist.com/blog/stok-takip-programi-nedir-isletmeniz-icin-neden-vazgecilmez
+
+İşletmenizde en çok hangisiyle karşılaşıyorsunuz?
