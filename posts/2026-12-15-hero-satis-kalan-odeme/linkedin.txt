@@ -1,0 +1,18 @@
+Taksitli satışta asıl soru satış anında değil, sonraki aylarda geliyor: Bu müşteri ne kadar ödedi, ne kadar kaldı, bir sonraki vade ne zaman?
+
+Birçok KOBİ'de bu bilgi bir deftere, bir Excel dosyasına ya da satışı yapan kişinin hafızasına dağılmış durumda. Müşteri aradığında ya da ay sonunda tahsilat listesi çıkarılırken kayıtlar tek tek karşılaştırılıyor.
+
+Argist Satış Yönetimi'nde ödeme durumu doğrudan satış kaydında tutuluyor:
+
+1. Satış, kayıtlı ürün ve hizmetler listeden seçilerek hızla oluşturuluyor; satılan ürün stoktan anında düşüyor.
+2. Satışın ödeme durumu ve kalan tutar satış kaydında görünüyor.
+3. Taksitli ödemelerde kalan tutarlar ve vade tarihleri izlenebiliyor.
+4. Satış fişi tek tıkla müşteriye e-postayla gönderiliyor.
+
+Örnek: 18.600 TL'lik, 3 eşit taksitli bir satışta ilk taksit 6.200 TL ödendiğinde kayıtta kalan 12.400 TL ve sonraki iki vade tarihi görünüyor. Tutarlar örnektir.
+
+Satış ve müşteri takibi, aylık 370 TL'den başlayan Temel pakette yer alıyor. 14 gün ücretsiz deneyebilirsiniz; kredi kartı gerekmez, deneme sonunda otomatik ücret alınmaz.
+
+argist.com
+
+Sizin işletmenizde taksitli satışların kalan ödemeleri nasıl takip ediliyor?
