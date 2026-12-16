@@ -1,0 +1,17 @@
+Servis bitti, araç teslime hazır. Peki fatura?
+
+Oto servis, teknik servis veya montaj ekibi olan işletmelerde teslim anı günün en yoğun anıdır. Müşteri bekler, kasada sıra vardır ve fatura çoğu zaman "sonra keseriz" listesine düşer. Bu da ay sonunda biriken faturalar, eksik kayıtlar ve "faturamı alamadım" telefonları demektir.
+
+Örnek bir senaryo: periyodik bakımda yağ ve filtre seti 2.350 TL, işçilik 1.200 TL. KDV ile toplam 4.260 TL. Argist'te akış şöyle işler:
+
+1. Parça ve işçilik kalemleri satış olarak kaydedilir; satış e-Arşiv faturaya dönüştürülür.
+2. Fatura oluşturulurken GİB'e otomatik gönderilir ve onay anlık alınır.
+3. Fatura müşteriye otomatik e-postayla gider; XML ve PDF hali 10 yıl boyunca bulutta saklanır.
+
+Yönetici tarafında da kazanım var: faturalar tarih, müşteri ve tutara göre filtrelenebilen bir fatura defterinde durur; taslak, satış, e-Arşiv ve imzalı e-Arşiv durumları tek yerden izlenir; faturayı oluşturan ve imzalayan personel görülür. Yoğun dönemlerde yüzlerce fatura tek seferde oluşturulup GİB'e gönderilebilir.
+
+E-Arşiv resmi fatura modülü Argist Kurumsal pakette yer alır; paketler aylık 370 TL'den başlar. 14 gün ücretsiz deneme, kredi kartı gerekmez.
+
+argist.com
+
+Görsel temsilidir, tutarlar örnektir.

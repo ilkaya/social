@@ -1,0 +1,20 @@
+Araç hazır. Fatura da hazır. 🔧
+
+Bir oto serviste en yoğun an teslim anıdır: müşteri anahtarı bekler, kasada sıra vardır, fatura ise çoğu zaman en sona kalır.
+
+Argist'le teslim tezgâhında akış şöyle işler:
+
+1️⃣ Bakımın parça ve işçilik kalemleri satış olarak kaydedilir; satış e-Arşiv faturaya dönüştürülür.
+2️⃣ Fatura oluşturulurken GİB'e otomatik gönderilir, onay anlık alınır.
+3️⃣ Fatura müşteriye otomatik e-postayla gider; XML ve PDF hali 10 yıl boyunca bulutta saklanır.
+
+Ay sonu yoğunluğunda ise yüzlerce faturayı tek seferde oluşturup GİB'e gönderebilir, hangi faturayı hangi personelin kestiğini de görebilirsin.
+
+Aylık 370 TL'den başlayan paketler, 14 gün ücretsiz, kredi kartı gerekmez. (E-Arşiv resmi fatura modülü Kurumsal pakette yer alır.)
+👉 argist.com
+
+Senin işletmende fatura teslimden önce mi kesiliyor, sonra mı? Yorumlarda yaz.
+
+(Görsel temsilidir, tutarlar örnektir.)
+
+#eArşiv #eArşivFatura #otoservis #otoTamir #GİB #faturalama #KOBİ #küçükişletme #işletmeyönetimi #dijitaldönüşüm #önmuhasebe #Argist
