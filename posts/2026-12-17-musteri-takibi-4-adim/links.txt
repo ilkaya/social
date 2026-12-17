@@ -1,0 +1,6 @@
+Instagram: YAYINLANMADI – Zapier "Video is still processing" hatası, 2 deneme, akışta görünmedi. Elle paylaşılacak:
+  Video: https://raw.githubusercontent.com/ilkaya/social/510a7b06067e22339b8266c2c805afac6c785f83/posts/2026-12-17-musteri-takibi-4-adim/reel.mp4
+  Kapak: https://raw.githubusercontent.com/ilkaya/social/510a7b06067e22339b8266c2c805afac6c785f83/posts/2026-12-17-musteri-takibi-4-adim/kapak.png
+  Açıklama: caption-instagram.txt
+LinkedIn: Zapier "Could not find entity" döndürdü; gönderi büyük olasılıkla oluştu (tek deneme). Argist LinkedIn sayfasında kontrol edin.
+Facebook: Zapier'de Facebook Pages bağlantısı yok, paylaşılmadı.
