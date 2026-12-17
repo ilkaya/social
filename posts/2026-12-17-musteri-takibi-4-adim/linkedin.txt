@@ -1,0 +1,18 @@
+Müşteri bilgisi Excel'de, görüşmeler telefonda, faturalar ayrı bir klasörde... Bu dağınıklık en çok tahsilatta ve tekrar satışta maliyet çıkarır.
+
+Argist blogundaki müşteri takibi rehberinden yola çıkarak, müşteri takibini düzene sokmak için 4 adım:
+
+1. Her müşteriye tek kart: İletişim bilgileri, verilen hizmetler ve görüşmeler aynı ekranda toplanır.
+2. Görüşmeleri kaydetmek: Arama, e-posta ve SMS kayıtları kronolojik olarak tutulur; ekipte kim ne konuştu, herkes görür.
+3. Faturayı müşteri kartına bağlamak: Ödendi, beklemede ve gecikmiş durumları tek bakışta izlenir.
+4. Etiketlemek ve raporlamak: Müşteri bazlı işlem yoğunluğu ve ödeme süreleri görünür hale gelir.
+
+Bir örnek: Ayda 14 sipariş veren bir müşteri ortalama 6 günde öderken, ayda 3 sipariş veren bir başkası 41 günde ödüyor olabilir. Bu fark Excel'de satırlar arasında kaybolur; raporda ise ilk bakışta görünür. \(Rakamlar örnektir.\)
+
+Argist'te müşteri kartı, iletişim geçmişi, faturalar ve raporlar tek platformda; mevcut müşteri listenizi Excel'den toplu olarak aktarabilirsiniz.
+
+Paketler aylık 370 TL'den başlıyor; 14 gün ücretsiz deneyebilirsiniz, kredi kartı gerekmiyor.
+
+Rehberin tamamı: https://argist.com/blog/musteri-takibi-faturalandirma-e-arsiv-fatura
+
+İşletmenizde müşteri takibi şu an nerede yapılıyor?
