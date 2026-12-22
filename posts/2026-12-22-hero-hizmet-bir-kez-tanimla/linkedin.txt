@@ -1,0 +1,18 @@
+Hizmet satan işletmelerde en çok zaman kaybettiren işlerden biri görünmez: aynı hizmeti her teklifte, her satışta yeniden yazmak.
+
+Bir klima servisini düşünelim. "Klima bakımı" günde onlarca kez teklife ve satışa giriyor. Her seferinde fiyat elle yazılıyor, süre ayrıca hesaplanıyor, bakımda kullanılan filtre ise stoktan çoğu zaman ayrıca düşülmüyor. Ay sonunda stok tutmuyor, aynı hizmetin teklifleri farklı fiyatlarla gitmiş oluyor.
+
+Argist Hizmet Yönetimi bu döngüyü tek bir tanımla çözüyor:
+
+1. Hizmet tanımı: Hizmetin adı, açıklaması, görseli ve fiyatı bir kez girilir, sonra tekrar tekrar kullanılır.
+2. Süre kaydı: Randevular ve zamana bağlı işler için hizmet süresi kayıtlıdır.
+3. Teklif ve satış bağlantısı: Teklif veya satış hazırlanırken kayıtlı hizmet listeden seçilir; veri yeniden girilmez.
+4. Stok bağlantısı: Hizmete bağlanan ürün, hizmet satıldığında stoktan otomatik olarak düşer.
+
+Örnek: Klima bakımı, 60 dakika, 1.500 TL, bağlı ürün klima filtresi. Satış kaydedildiğinde filtre stoğu 12'den 11'e iner. Tutarlar örnektir.
+
+Bu yaklaşımın getirisi yalnızca zaman değil; fiyat tutarlılığı ve güvenilir stok verisi de. Ekipteki herkes aynı tanımdan çalıştığında teklifler standartlaşır.
+
+Argist'te paketler aylık 370 TL'den başlıyor. 14 gün ücretsiz deneyebilirsiniz; kredi kartı gerekmez ve deneme sonunda otomatik ücret alınmaz.
+
+https://argist.com
