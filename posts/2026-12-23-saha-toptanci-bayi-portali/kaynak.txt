@@ -1,0 +1,5 @@
+Saha senaryosu – sektör: toptancı deposu. Fotoğraf kullanılmadı (images.pexels.com ve images.unsplash.com proxy tarafından engellendi, 403). Tipografi + temsili telefon/portal arayüzü.
+Özellik kaynağı: https://argist.com/en/customer-portal ("Your customers log in through your domain to track their own transactions, pay invoices, and open support requests."; "Invoice and quote viewing", "Online invoice payment", "Support request creation", "Contract and document archive")
+Paket: https://argist.com/en/pricing (Customer portal Basic/Temel pakette)
+Yazı tipi: Plus Jakarta Sans (Google Fonts, OFL)
+Bayi adı ve tutarlar kurgusaldır.
