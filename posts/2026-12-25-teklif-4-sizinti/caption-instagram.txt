@@ -1,0 +1,21 @@
+100 teklif gönderdin. Kaçı satışa döndü? 📉
+
+Satış, teklif gittiği an değil, sonraki günlerde kazanılır ya da kaybedilir. Temsili bir örnekte 100 tekliften 70'i açılıyor, 40'ına yanıt geliyor, 22'si onaylanıyor ve sadece 18'i satışa dönüyor. Aradaki kayıp 4 noktada yaşanıyor:
+
+1️⃣ Teklif açılmadı: E-posta eki spama düşebilir. Telefonda hızlı açılan bir bağlantı gönder, mümkünse SMS ile ilet.
+2️⃣ Açıldı, cevap yok: Sessizlik "hayır" değil. 24. saatte kısa bir mesaj, 2-3. gün telefon, geçerlilik bitmeden hatırlatma, süre dolunca güncel teklif ya da kapanış notu.
+3️⃣ "Fiyat yüksek": Tek fiyat yerine 2-3 seçenek sun. İndirim yapacaksan karşılığını iste (peşin ödeme, uzun sözleşme, geniş kapsam). "Neyle karşılaştırıyorsunuz?" diye sor.
+4️⃣ Onaylandı ama satışa dönmedi: WhatsApp onayını faturaya elle yazma. Onayı dijital al, onaylanan teklifi doğrudan satışa ve faturaya çevir.
+
+Peki %5 fark ne eder? Ayda 30 teklif, ortalama 20.000 TL tutar örneğinde dönüşüm %20'den %25'e çıkınca ayda yaklaşık 30.000 TL, yılda 360.000 TL fazla satış demek. Kendi rakamın: aylık teklif × ortalama tutar × 0,05.
+
+Argist Teklif Yönetimi'nde teklifin durumunu canlı takip eder, otomatik hatırlatma kurar, SMS veya e-postayla dijital onay alır, onaylanan teklifi tek tıkla faturaya dönüştürürsün.
+
+📌 Kaydet, satış ekibine gönder.
+Detaylar: argist.com/blog/tekliften-satisa-musteri-tekliflerini-siparise-donusturmenin-yollari
+
+Aylık 370 TL'den başlayan paketler, 14 gün ücretsiz. Kredi kartı gerekmez: argist.com
+
+(Tutarlar örnektir)
+
+#teklif #fiyatteklifi #satış #satışyönetimi #kobi #küçükişletme #girişimcilik #esnaf #ticaret #müşteritakibi #satışipuçları #dijitalleşme #argist

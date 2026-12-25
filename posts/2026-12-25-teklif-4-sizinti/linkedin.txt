@@ -1,0 +1,19 @@
+Teklif göndermek işin yarısı. Satış, teklif gittikten sonraki günlerde kazanılıyor ya da kaybediliyor.
+
+Argist Blog'daki temsili bir örnekte gönderilen 100 tekliften 70'i açılıyor, 40'ına yanıt geliyor, 22'si onaylanıyor ve yalnızca 18'i siparişe ya da faturaya dönüşüyor. Kayıplar dört noktada yoğunlaşıyor:
+
+1. Teklif açılmıyor. E-posta eki spam klasörüne düşebilir. Telefonda hızlı açılan bir bağlantı, mümkünse SMS ile birlikte, görülme oranını artırır.
+
+2. Teklif açılıyor ama yanıt gelmiyor. Sessizlik ret değil, tamamlanmamış bir iş. Basit bir takip takvimi işe yarar: 24. saatte kısa bir kontrol mesajı, 2-3. gün telefon, geçerlilik tarihinden önce hatırlatma, süre dolduğunda güncel teklif ya da kapanış notu.
+
+3. Fiyat itirazı geliyor. Tek fiyat yerine temel, standart ve kapsamlı gibi 2-3 seçenek sunmak pazarlığı fiyattan kapsama taşır. İndirim yapılacaksa karşılığında peşin ödeme, daha uzun sözleşme ya da daha geniş kapsam istenebilir. Müşterinin neyle karşılaştırdığını sormak da önemli; diğer teklif çoğu zaman daha az şey kapsıyor.
+
+4. Onay geliyor ama satışa dönüşmesi gecikiyor. Sözlü ya da mesajla gelen onaylar siparişe ve faturaya elle yeniden yazılıyor. Onayı dijital almak ve onaylanan teklifi doğrudan satışa çevirmek bu gecikmeyi ortadan kaldırır.
+
+Küçük bir iyileşmenin etkisi büyük: Ayda 30 teklif ve ortalama 20.000 TL tutar örneğinde dönüşümün %20'den %25'e çıkması, aylık yaklaşık 30.000 TL, yıllık 360.000 TL ek satış anlamına geliyor. Kendi işletmeniz için hızlı formül: aylık teklif sayısı × ortalama tutar × 0,05. Tutarlar örnektir.
+
+Argist Teklif Yönetimi; teklif durumunu canlı takip, otomatik hatırlatmalar, SMS veya e-postayla dijital onay, revizyon geçmişi ve onaylanan teklifi tek tıkla faturaya dönüştürme imkânını tek panelde sunar.
+
+Yazının tamamı: argist.com/blog/tekliften-satisa-musteri-tekliflerini-siparise-donusturmenin-yollari
+
+Aylık 370 TL'den başlayan paketler, 14 gün ücretsiz deneme, kredi kartı gerekmez: argist.com
