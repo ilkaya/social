@@ -1,0 +1,19 @@
+Sen uyurken mağazan satsın.
+
+Online satış yapan küçük işletmelerde siparişlerin önemli bir kısmı mesai dışında gelir. Sorun siparişin gelmesi değil, sabah ofise gelindiğinde başlayan iş yüküdür: ödeme geldi mi, ürün stokta kaldı mı, fatura kesildi mi, hangi sepet yarım kaldı?
+
+Örnek bir senaryo düşünelim: Gece 02:14'te bir müşteri el yapımı mum ve keten çantadan oluşan 770 TL'lik bir sipariş veriyor. Argist E-Mağaza'da bu sipariş sabaha şu hâlde hazır olur:
+
+1. Ödeme, sanal POS üzerinden kartla alınmıştır. 15'ten fazla banka ve ödeme kuruluşu desteklenir.
+2. Sipariş geldiği anda e-posta ve SMS bildirimi gönderilmiştir.
+3. Satılan ürün stoktan anında düşülmüştür; keten çanta 18'den 17'ye iner.
+4. Açık sepetler, tamamlanan ve iptal edilen siparişler tek ekranda listelenir.
+5. Sipariş tek tıkla e-Arşiv faturaya dönüştürülür.
+
+Mağaza kendi alan adınızla ya da ücretsiz Argist alt alan adıyla açılır; mobil uyumlu şablonlar sayesinde telefonda da hızlı çalışır.
+
+E-Mağaza, Kurumsal pakette yer alır: aylık 1.700 TL, yıllık ödemede aylık 1.445 TL. Argist paketleri aylık 370 TL'den başlar. 14 gün ücretsiz denemek için kredi kartı gerekmez, deneme sonunda otomatik ücret alınmaz.
+
+Detaylar: https://argist.com/en/e-commerce
+
+Görsel temsilidir, tutarlar örnektir.
