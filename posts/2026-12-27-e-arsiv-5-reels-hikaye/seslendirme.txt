@@ -1,9 +1,8 @@
-Ses: Daniel (Mehmet Usta, erkek) + Matilda (Elif, kadın) – ElevenLabs eleven_v4, her karakterin tüm replikleri tek parça, hızlandırma yok · Yazı tipi: Rubik · Süre: 32,4 sn · Tür: hero reklam + hikâye, fiyatlı
-MEHMET: Ne? Bir Ocak'tan itibaren bütün faturalar e-Arşiv mi?
-ELİF: Evet usta. Basit usulde de, işletme defteri tutanda da tutar sınırı kalmıyor.
-MEHMET: Entegratör, kontör, kurulum... Bu iş haftalar sürer.
-ELİF: Argist'le GİB şifrenle on dakikada kesmeye başlarsın. Kontör ücreti de yok.
-MEHMET: Fatura nereye gidiyor peki?
-ELİF: GİB'e otomatik gider, müşteriye e-postayla ulaşır.
-MEHMET: Tamam o zaman, iki bin yirmi yediye hazırız!
-ELİF: E-Arşiv, Kurumsal pakette aylık bin yedi yüz lira. On dört gün ücretsiz dene.
+Ses: Bill (Mehmet Usta, erkek) + Matilda (Elif, kadın) – ElevenLabs eleven_v4, her karakterin tüm replikleri tek parça, hızlandırma yok · Yazı tipi: Rubik · Süre: 33,7 sn · Tür: hero reklam + hikâye, fiyatlı (aylık 370 TL'den)
+ELİF: Usta, müjde! Argist'te e-Arşiv faturada kontör ücreti yok.
+MEHMET: İyi de kızım, bir Ocak'tan sonra bütün faturalar e-Arşiv olacakmış.
+ELİF: Evet. Basit usulde de, işletme defteri tutanda da tutar sınırı kalmıyor.
+MEHMET: Kurulumu haftalar sürmez mi?
+ELİF: GİB şifrenle on dakikada kesmeye başlarsın. Fatura GİB'e ve müşteriye otomatik gider.
+MEHMET: Kontör yok, kurulum on dakika. Tamam, iki bin yirmi yediye hazırız.
+ELİF: Aylık üç yüz yetmiş liradan başlayan paketler. On dört gün ücretsiz dene.

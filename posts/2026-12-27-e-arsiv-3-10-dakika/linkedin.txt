@@ -7,4 +7,4 @@ Argist'te süreç üç adımdan oluşuyor:
 
 1 Ocak 2027'den itibaren basit usulde vergilendirilen ve işletme hesabı esasına göre defter tutan işletmeler için tüm faturalar e-Arşiv olacak. Geçişi yılbaşı yoğunluğundan önce tamamlamak, ilk faturaları sakin bir dönemde denemek demek.
 
-e-Arşiv modülü Kurumsal pakette, aylık 1.700 TL; kontör ücreti yok. 14 gün ücretsiz deneme, kredi kartı gerekmez: https://argist.com
+Kontör ücreti yok. Aylık 370 TL'den başlayan paketler, 14 gün ücretsiz deneme, kredi kartı gerekmez: https://argist.com
