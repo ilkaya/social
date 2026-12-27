@@ -1,0 +1,17 @@
+Stok bittiğinde fark etmek, çoğu işletme için gecikmiş sipariş ve kaybedilen satış demek. Tedarik birkaç gün sürüyorsa, uyarıyı ürün tükenmeden almak gerekir.
+
+Kritik stok seviyesini belirlemenin pratik bir yolu var:
+
+1. Ürünün günlük ortalama satışına bakın. Örnek: günde 6 adet.
+2. Bunu tedarik süresiyle çarpın. Örnek: 5 gün → 6 × 5 = 30 adet.
+3. Bu sayıyı ürünün kritik stok seviyesi olarak tanımlayın.
+
+Böylece stok 30 adedin altına indiğinde, yeni ürün gelene kadar satmaya yetecek miktar hâlâ elinizde olur. Hızlı satan ürünlerde ve uzun tedarik sürelerinde seviyeyi buna göre yükseltmek mantıklı olur.
+
+Argist'te kritik stok seviyesi her ürün için ayrı girilir. Stok bu limitin altına düştüğünde e-posta uyarısı gelir, ürün listesinde turuncu stok etiketi ve ürün detayında uyarı görünür. Uyarı; satış faturası, E-Mağaza siparişi, tekliften satışa dönüşüm veya elle yapılan stok hareketiyle tetiklenir.
+
+Aylık 370 TL'den başlayan paketler, 14 gün ücretsiz deneme, kredi kartı gerekmez: argist.com
+
+Detaylı anlatım: argist.com/blog/kritik-stok
+
+Tutarlar örnektir, ekranlar temsilidir.

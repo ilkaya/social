@@ -1,0 +1,16 @@
+Ürün bitmeden haberin olsun 📦 Kritik stok seviyesini 3 adımda belirle:
+
+1️⃣ Günde kaç adet sattığına bak: 6
+2️⃣ Tedarik süresiyle çarp: 6 × 5 gün = 30
+3️⃣ Çıkan sayıyı ürünün kritik stok seviyesi yap: 30
+
+Argist'te kritik stok seviyesini ürünü eklerken ya da sonradan girersin. Stok bu limitin altına düştüğünde e-postayla uyarı gelir; ürün listesinde turuncu stok etiketi ve ürün detayında uyarı görünür. Satış faturası, E-Mağaza siparişi, tekliften satışa dönüşüm ya da elle stok hareketi fark etmez, hepsinde çalışır.
+
+Aylık 370 TL'den başlayan paketler, 14 gün ücretsiz dene, kredi kartı gerekmez 👉 argist.com
+Detaylar: argist.com/blog/kritik-stok
+
+Senin en hızlı biten ürünün hangisi? Yorumlarda yaz 👇 Stoğu takip eden ekip arkadaşına da gönder.
+
+(Tutarlar örnektir, ekranlar temsilidir.)
+
+#stoktakibi #kritikstok #stokyönetimi #envanter #depo #kobi #küçükişletme #esnaf #perakende #girişimcilik #dijitaldönüşüm #argist
