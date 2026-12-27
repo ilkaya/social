@@ -1,0 +1,10 @@
+e-Arşiv'e geçiş çoğu işletmede haftalar süren bir proje gibi görülüyor. Oysa başlangıç için gereken bilgi çoğu zaman elinizde: GİB şifreniz.
+
+Argist'te süreç üç adımdan oluşuyor:
+1. GİB şifrenizle bağlanırsınız; e-Arşiv 10 dakika içinde kullanıma açılır.
+2. Faturanızı müşteri ve ürün bilgileriyle oluşturursunuz.
+3. Fatura GİB'e otomatik gönderilir, onay anlık alınır ve müşteriye e-postayla ulaşır.
+
+1 Ocak 2027'den itibaren basit usulde vergilendirilen ve işletme hesabı esasına göre defter tutan işletmeler için tüm faturalar e-Arşiv olacak. Geçişi yılbaşı yoğunluğundan önce tamamlamak, ilk faturaları sakin bir dönemde denemek demek.
+
+e-Arşiv modülü Kurumsal pakette, aylık 1.700 TL; kontör ücreti yok. 14 gün ücretsiz deneme, kredi kartı gerekmez: https://argist.com

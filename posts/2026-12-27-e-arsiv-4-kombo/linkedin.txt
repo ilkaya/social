@@ -1,0 +1,9 @@
+2027'ye girerken e-Arşiv için üç şeyi bilmekte fayda var.
+
+1. Zorunluluk: 1 Ocak 2027'den itibaren basit usulde vergilendirilen ve işletme hesabı esasına göre defter tutan mükellefler, tutara bakılmaksızın tüm faturalarını e-Arşiv olarak düzenleyecek. Kaynak: VUK Genel Tebliği Sıra No: 589.
+2. Maliyet: Argist e-Arşiv'de kontör ücreti yok; fatura sayısı arttıkça maliyet artmaz.
+3. Süre: GİB şifrenizle 10 dakika içinde e-Arşiv kesmeye başlayabilirsiniz. Faturalar GİB'e otomatik gönderilir ve müşteriye e-postayla ulaşır.
+
+Kâğıt faturadan geçiş yapacak işletmeler için en kolay yol, yılbaşı yoğunluğundan önce sistemi kurup ilk faturaları denemek.
+
+e-Arşiv modülü Kurumsal pakette, aylık 1.700 TL. 14 gün ücretsiz deneme, kredi kartı gerekmez: https://argist.com
