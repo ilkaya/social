@@ -1,0 +1,20 @@
+Ödenmeyen bir faturada işinizi en çok zorlayan şey çoğu zaman tutar değil, kanıtın eksik olmasıdır.
+
+Bir örnek düşünelim: 18.400 TL'lik bir faturanın vadesi iki hafta önce geçti. Müşteri "fatura bize hiç ulaşmadı" diyor. Faturayı ne zaman gönderdiğinizi, kaç kez hatırlattığınızı ve siparişin onaylandığını belgeleyemiyorsanız, her sonraki adım yavaşlar.
+
+Argist blogundaki tahsilat rehberine göre, ihtarname aşamasına geçmeden önce şu belge setinin hazır olması gerekir:
+
+1. Faturanın kendisi
+2. Gönderim kanıtı: ne zaman gönderildiği, görüntülenip görüntülenmediği
+3. Tarihli hatırlatma dökümü
+4. Varsa sözleşme ya da sipariş onayı
+
+Tekrarlanan hatırlatmalara rağmen ödeme gelmezse noter aracılığıyla ihtarname gönderilir; icra takibi son çaredir. Tutar büyükse hukuk danışmanına başvurmak gerekir. Riski baştan azaltmak için peşin ya da kapora almak, sık faturalamak ve faturaları düzenli kayıt altında tutmak iyi alışkanlıklardır.
+
+Argist'te ödeme hatırlatmaları SMS ve e-postayla otomatik gönderilir, vadeler cari hesapta anlık izlenir ve müşteri bazlı belge dökümü PDF veya Excel olarak alınabilir. Böylece tahsilat masasına oturduğunuzda dosyanız hazırdır.
+
+Aylık 370 TL'den başlayan paketlerle 14 gün ücretsiz deneyebilirsiniz; kredi kartı gerekmez.
+
+Rehberin tamamı: argist.com/blog/odenmeyen-faturalar-icin-yasal-surec-tahsilat-gecikmelerinde-ne-yapilmali
+
+Not: Tutarlar örnektir; bu içerik hukuki danışmanlık değildir.
