@@ -1,0 +1,18 @@
+Ay sonunda kasa sayımı yapan pek çok işletme sahibinin ortak sorusu aynı: "Bu para nereye gitti?"
+
+Sorun çoğu zaman paranın kendisinde değil, kaydın dağınık olmasında. Nakit kasada, bir kısmı bankada; küçük masraflar gün içinde yapılıyor ama deftere akşam, hatırlandığı kadarıyla yazılıyor. Sonuç: tutmayan bir bakiye ve sağlıklı karar verilemeyen bir nakit tablosu.
+
+Basit bir örnek \(tutarlar örnektir\): Gün içinde 4.800 TL satış, 650 TL malzeme gideri ve 7.600 TL tahsilat. Her hareket anında kaydedildiğinde kasa bakiyesi 11.750 TL olarak hemen görünür; banka hesabı ise ayrı izlenir. Akşam yeniden hesaplamaya gerek kalmaz.
+
+Argist Kasa Defteri bunu üç adımda sağlar:
+1. Gelir ve gider hareketleri anında kayda geçer.
+2. Kasa ve banka hesapları ayrı ayrı takip edilir.
+3. Masraflar etiketlenir; günlük, haftalık veya aylık rapor tek tıkla PDF ya da Excel olarak alınır.
+
+Böylece nakdin nereden gelip nereye gittiği, ay sonunu beklemeden görünür hale gelir.
+
+Argist paketleri aylık 370 TL'den başlıyor. 14 gün ücretsiz deneyebilirsiniz; kredi kartı gerekmez, deneme sonunda otomatik ücret alınmaz.
+
+İşletmenizde kasa takibini bugün nasıl yapıyorsunuz: defter, Excel, yoksa bir yazılım?
+
+https://argist.com
