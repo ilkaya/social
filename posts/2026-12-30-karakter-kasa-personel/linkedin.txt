@@ -1,0 +1,16 @@
+Birden fazla personelin kullandığı bir kasada açık çıktığında asıl sorun para değil, belirsizliktir.
+
+Kurgusal bir mağaza düşünelim: akşam kapanışında kasa 850 TL eksik. Gün içinde kasiyer satış girmiş, depo sorumlusu malzeme için para almış, müdür tahsilat yapmış. Kimin ne yaptığı kayıtlı değilse geriye tahmin ve tatsız bir konuşma kalıyor.
+
+Argist Kasa Defteri'nde:
+
+• Her personel kendi yetkisiyle işlem yapar
+• Her kasa hareketi personelin adıyla ve benzersiz bir işlem numarasıyla kaydedilir
+• Gün sonu raporu tek tıkla PDF veya Excel olarak alınır
+
+Böylece kapanış dakikalar sürer ve kimse suçlanmaz; kayıt ortadadır.
+
+Argist'i 14 gün ücretsiz deneyebilirsiniz, kredi kartı gerekmez. Paketler aylık 370 TL'den başlıyor.
+https://argist.com
+
+Karakterler kurgusaldır; tutarlar örnektir.

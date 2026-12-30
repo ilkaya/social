@@ -1,0 +1,10 @@
+Ses: Emre/Daniel (erkek) + Selin/Matilda (kadın) – ElevenLabs eleven_v4, karakter başına tek parça, hızlandırma yok · Yazı tipi: Plus Jakarta Sans · Tür: karakterli diyalog sahnesi (sorun-çözüm), fiyat CTA kartında · Şablon: templates/reels-karakter-diyalog
+EMRE: Selin abla, kasa yine tutmadı. Sekiz yüz elli lira eksik.
+SELİN: Yine mi? Bugün kasaya kimler baktı?
+EMRE: Ayşe, Burak, bir de ben. Kim ne aldı, kimse hatırlamıyor.
+SELİN: Tamam, sakin. Argist'i aç, bir bakalım.
+EMRE: Haa... Burak öğlen malzemeye vermiş. Adıyla, işlem numarasıyla yazıyor.
+SELİN: Gördün mü? Kimseyi suçlamaya gerek yok. Herkes kendi yetkisiyle giriyor, her hareket kayıtlı.
+EMRE: Gün sonu raporunu da buradan mı alıyorum?
+SELİN: Tek tık. Pi di ef ya da Excel. Hadi kapatalım, eve gidelim.
+Özellik kaynağı: 03.12.2026 kasa içeriğinde doğrulanan ifadeler (personel adıyla ve işlem numarasıyla kayıt, PDF/Excel gün sonu raporu); çoklu personel yetkisi argist.com/fiyatlar (Temel paket). Fiyat 05.12 değeri (fiyatlar sayfası bu çalışmada açılamadı).
