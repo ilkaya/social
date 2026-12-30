@@ -1,0 +1,16 @@
+Tatlı Köşe · Bölüm 1/3: Bir saatte teklif
+
+Küçük bir pastaneye bir firmadan telefon geliyor: 200 kişilik yılbaşı ikramı için bir saat içinde fiyat teklifi isteniyor. Elle hazırlanan bir teklifte fiyatları toplamak, KDV'yi kontrol etmek ve belgeyi düzenlemek bu süreyi kolayca aşar.
+
+Kurgusal serimizde Deniz ve Kaan bunu Argist ile yapıyor:
+
+• Ürünler listeden seçilir, adet girilir; KDV ve toplam otomatik hesaplanır
+• Logolu PDF teklif e-posta veya SMS ile gider
+• Müşteri teklifi dijital olarak onaylar
+
+Teklif onaylanıyor ama yeni soru hemen geliyor: Yarın sabaha 200 kişilik malzeme yeter mi? Bölüm 2 stok yönetimi üzerine.
+
+Argist'i 14 gün ücretsiz deneyebilirsiniz, kredi kartı gerekmez. Paketler aylık 370 TL'den başlıyor.
+https://argist.com
+
+Karakterler kurgusaldır; tutarlar örnektir.
