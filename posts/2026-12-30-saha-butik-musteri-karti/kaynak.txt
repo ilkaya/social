@@ -1,0 +1,5 @@
+Saha senaryosu – sektör: butik (giyim). Fotoğraf kullanılmadı: images.pexels.com ve images.unsplash.com proxy tarafından engellendi (403). Tipografi + çizim askılık + temsili müşteri kartı.
+Özellik kaynağı: https://argist.com/blog/musteri-takibi-faturalandirma-e-arsiv-fatura (müşteri kartı: e-posta, telefon, verilen hizmetler, yapılan görüşmeler; faturalar "Ödendi", "beklemede", "gecikmiş"; müşteri bazlı işlem yoğunluğu ve fatura ödeme süreleri raporları)
+Fiyat: argist.com/fiyatlar bu çalışmada açılamadı; 05.12.2026 değeri (Temel 370 TL/ay) kullanıldı. Müşteri ve gelir-gider takibi Temel pakette.
+Yazı tipi: Archivo (Google Fonts, OFL)
+Müşteri adı ve tutarlar kurgusaldır.
