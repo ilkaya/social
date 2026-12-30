@@ -1,0 +1,13 @@
+Ses: Sarah (Zeynep, kadın) + Daniel (Murat, erkek) – ElevenLabs eleven_v4, karakter başına tek parça, atempo 1.05 · Yazı tipi: Montserrat · Tür: 2 karakterli blog bilgi diyaloğu, sonda reklam (fiyatlı)
+Blog: https://argist.com/blog/abonelik-bazli-otomatik-fatura-kesen-programlar-var-mi (15 müşteri x 5.000 TL örneği, fatura başına 5-15 dk, 5 adım: tanımlama, otomatik tetikleme, e-posta gönderimi, muhasebe/cari kaydı, takip ve hatırlatma)
+ZEYNEP: Murat, her ay aynı faturayı elle kesme. Bırak, otomatik kesilsin!
+MURAT: On beş bakım müşterim var, her biri ayda beş bin lira. Ben hallediyorum.
+ZEYNEP: Her fatura beş ila on beş dakika sürüyor. On beş müşteride ayda dört saate yakın gidebilir.
+MURAT: Bir de unuttuğum ay oluyor, tahsilat kayıyor.
+ZEYNEP: İşte bu yüzden. Müşteri, hizmet, tutar ve periyodu bir kez tanımla. Tarih gelince fatura kendiliğinden oluşur, müşteriye e-postayla gider.
+MURAT: Muhasebe kaydını kim yapacak?
+ZEYNEP: Cari hesaba otomatik işlenir. Ödeme gelmezse sistem hatırlatır.
+MURAT: Bunu nerede kuruyorum?
+ZEYNEP: Argist'te. Aylık üç yüz yetmiş liradan başlayan paketler. On dört gün ücretsiz dene.
+Hesap: 15 x 5-15 dk = 75-225 dk/ay (en fazla 3 sa 45 dk, "4 saate yakın"). 15 x 5.000 TL = 75.000 TL/ay fatura.
+Paket: otomatik faturalandırma Profesyonel (670 TL/ay) ve Kurumsal pakette; videoda genel ifade "370 TL'den başlayan paketler", kapanış kartında paket notu.

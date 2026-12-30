@@ -1,0 +1,18 @@
+Her ay aynı müşteriye aynı faturayı kesiyorsanız, bu iş artık elle yapılmak zorunda değil.
+
+Argist blogundaki örnekle düşünelim: 15 müşteriye her ay 5.000 TL bakım faturası kesen bir işletme. Elle hazırlanan her fatura 5-15 dakika sürüyor; 15 müşteride bu ayda 225 dakikaya kadar çıkıyor. Asıl maliyet ise unutulan bir faturanın geciktirdiği tahsilat.
+
+Abonelik bazlı otomatik faturalama beş adımda çalışır:
+
+• Müşteri, hizmet, tutar, periyot ve başlangıç tarihi bir kez tanımlanır
+• Tarih geldiğinde fatura sistem tarafından oluşturulur
+• Fatura müşterinin e-posta adresine otomatik gider
+• Fatura cari hesaba işlenir
+• Ödeme yapılmazsa sistem uyarır ve müşteriye hatırlatma gönderir
+
+Bakım, destek, danışmanlık, yazılım aboneliği, kira, aidat ya da üyelik ücreti tahsil eden her işletme için uygun bir model. Türkiye'de e-Arşiv ve e-Fatura uyumu da seçimde belirleyici.
+
+Yazının tamamı: https://argist.com/blog/abonelik-bazli-otomatik-fatura-kesen-programlar-var-mi
+
+Argist'i 14 gün ücretsiz deneyebilirsiniz, kredi kartı gerekmez. Paketler aylık 370 TL'den başlıyor; otomatik faturalandırma Profesyonel ve Kurumsal pakette.
+https://argist.com

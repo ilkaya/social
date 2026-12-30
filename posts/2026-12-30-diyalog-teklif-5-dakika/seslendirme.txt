@@ -1,0 +1,12 @@
+Ses: Matilda (Ece, kadın) + Bill (Kerem, erkek) – ElevenLabs eleven_v4, karakter başına tek parça, atempo 1.05 · Yazı tipi: Space Grotesk · Tür: 2 karakterli diyalog/senaryo reklam (fiyatlı)
+ECE: Kerem, teklifi Argist'te beş dakikada hazırladım. Müşteri onayladı bile!
+KEREM: Beş dakika mı? Ben daha KDV'yi hesaplıyorum.
+ECE: Ürünü listeden seç, adedi gir. KDV, indirim ve toplam kendiliğinden hesaplanıyor.
+KEREM: Peki müşteriye nasıl gidiyor?
+ECE: Logolu PDF, e-postayla ya da SMS'le gidiyor. Müşteri teklifi dijital olarak onaylıyor.
+KEREM: Cevap vermezse peşinden ben mi koşacağım?
+ECE: Hatırlatmayı Argist yapıyor. Onaylanan teklif de tek tıkla faturaya dönüşüyor.
+KEREM: Tamam, ikna oldum. Hemen deniyorum!
+ECE: Aylık üç yüz yetmiş liradan başlayan paketler. On dört gün ücretsiz dene.
+Özellik kaynağı: 12.12.2026 ve 25.12.2026 teklif içeriklerinde argist.com'dan doğrulanan ifadeler (argist.com/blog/5-dakikada-teklif-hazirlamanin-yolu-hazir-sablonlar-ve-otomasyon, argist.com/blog/tekliften-satisa-musteri-tekliflerini-siparise-donusturmenin-yollari). Teklif Temel pakette (370 TL/ay, 05.12 değeri; fiyatlar sayfası bu çalışmada açılamadı).
+Örnek teklif (kurgusal): Logo tasarımı 1 x 12.000 + Sosyal medya yönetimi 3 x 8.000 = 36.000; indirim %10 = -3.600; KDV %20 (32.400 üzerinden) = 6.480; toplam 38.880 TL.
