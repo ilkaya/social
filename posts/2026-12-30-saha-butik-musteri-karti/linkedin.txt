@@ -4,14 +4,14 @@ Bir giyim butiği düşünelim. Müşteri iki hafta önce telefonda bir trençko
 
 Argist müşteri yönetimi bu dağınıklığı tek bir müşteri kartında topluyor:
 
-- İletişim bilgileri ve sunulan hizmetler aynı ekranda
-- Yapılan görüşmelerin kaydı, böylece önceki talep ve notlar kaybolmuyor
-- Faturaların "ödendi", "beklemede" ve "gecikmiş" durumlarının anlık takibi
-- Müşteri bazlı işlem yoğunluğu ve fatura ödeme süreleri gibi raporlar
+• İletişim bilgileri ve sunulan hizmetler aynı ekranda
+• Yapılan görüşmelerin kaydı, böylece önceki talep ve notlar kaybolmuyor
+• Faturaların "ödendi", "beklemede" ve "gecikmiş" durumlarının anlık takibi
+• Müşteri bazlı işlem yoğunluğu ve fatura ödeme süreleri gibi raporlar
 
 Butik örneği temsili; aynı akış kuaför, ajans ya da servis işletmesinde de geçerli. Müşteriyi adıyla ve isteğiyle karşılamak hem satışı hem tahsilatı kolaylaştırıyor.
 
 Argist'i 14 gün ücretsiz deneyebilirsiniz, kredi kartı gerekmez. Paketler aylık 370 TL'den başlıyor.
-argist.com
+https://argist.com
 
 Görsel temsilidir; ad ve tutarlar örnektir.
