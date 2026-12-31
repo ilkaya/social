@@ -1,0 +1,14 @@
+Ek içerik (kullanıcı isteğiyle, 31.12.2026) – komik reklam Reels – 21,5 sn – eleven_v4, karakter başına tek parça, atempo 1.05
+Ahmet Bey (müşteri, yalnızca ses, telefon filtresi) – ElevenLabs Daniel (onwK4e9ZLuTAKqWW03F9)
+Serkan (işletme sahibi) – ElevenLabs Bill (pqHfZKP75CvOlQylNhV4)
+Merve (muhasebe) – ElevenLabs Matilda (XrExE9yKIg1WjnnlVkGX)
+Ses efektleri: sentezlenmiş bildirim sesi, geçiş sesi, kapanış çanı (ffmpeg ile üretildi)
+
+AHMET BEY: Abi, haftaya kesin ödüyorum.
+AHMET BEY: Haftaya kesin.
+AHMET BEY: Cuma günü gönderiyorum.
+AHMET BEY: Pazartesi ilk iş.
+AHMET BEY: Abi, unutmadım!
+SERKAN: Unutmadın tabii… Defter burada, notlar orada. Kim kaça borçlu, bilen yok!
+MERVE: Bırak o defteri. Argist'te hepsi tek ekranda.
+SERKAN: Kim ödedi, kim ödemedi… Hepsi belli!
