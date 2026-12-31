@@ -1,0 +1,21 @@
+Yarın 1 Ocak 2027. Kâğıt faturada tutar sınırı dönemi bu gece kapanıyor.
+
+Argist Blog'daki 2026 GİB güncellemeleri yazısına göre, 1 Ocak 2025 ile 31 Aralık 2026 arasında KDV dahil 3.000 TL'yi aşmayan faturalar kâğıt ortamda düzenlenebiliyordu. 2027'den itibaren ise tutar sınırı olmadan faturaların e-Arşiv formatında düzenlenmesi gerekiyor.
+
+Bugünkü kısa videomuzda bir kırtasiye dükkânında yılbaşı akşamı geçen konuşmayı canlandırdık: dükkân sahibi Hakan Bey fatura koçanını yarına saklamak isterken çalışanı Nazlı onu uyarıyor. Karakterler kurgusal, ama soru gerçek: Yarın sabah ilk faturanızı nasıl keseceksiniz?
+
+İşletme yöneticileri için bu akşam yapılabilecek üç kontrol:
+
+1. Fatura akışı: Bugüne kadar koçanla kesilen küçük tutarlı satışlar için e-Arşiv düzeninizi hazır edin.
+2. Mali mühür ve e-imza: Tüzel kişiler mali mühür, şahıs işletmeleri e-imza veya mali mühür kullanıyor. Süresi dolan mühür ya da imza yenilenmezse e-Belge kesimi durabilir.
+3. Entegrasyon: Kullandığınız sistemin GİB entegrasyonunun 2027 değişikliklerine hazır olduğunu doğrulayın.
+
+Argist'te resmi GİB entegrasyonu sayesinde 2027 geçişi sisteme otomatik yansıyor ve kullanıcının ek bir işlem yapması gerekmiyor. Mühür ve imza geçerlilik tarihi de panelden takip edilebiliyor.
+
+Kapsam işletmeden işletmeye değişebilir; kendi durumunuz için mali müşavirinizle teyit etmenizi öneririz.
+
+Yazının tamamı: https://argist.com/blog/2026-gib-guncellemeleri
+
+Aylık 370 TL'den başlayan paketlerle 14 gün ücretsiz deneyebilirsiniz, kredi kartı gerekmez: https://argist.com
+
+Herkese verimli ve sorunsuz bir 2027 dileriz.
