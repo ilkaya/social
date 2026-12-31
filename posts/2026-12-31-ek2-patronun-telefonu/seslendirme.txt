@@ -1,0 +1,11 @@
+Ek içerik 2 (kullanıcı isteğiyle, 31.12.2026) – "Patronun telefonunu 10 saniyeliğine açtık" – 17,5 sn – tek anlatıcı
+Anlatıcı: ElevenLabs Roger (CwhRBWXzGAHq8TQ4Fs17), eleven_v4, tek parça, hızlandırma yok (Callum ve George da denendi)
+Ses efektleri: 7 farklı sentez bildirim sesi, titreşim, geçiş sesi, kapanış çanı (ffmpeg/numpy ile üretildi)
+
+ANLATICI: Patronun telefonunu bir açtık...
+ANLATICI: Teklif ne oldu?
+ANLATICI: Maaş ne zaman?
+ANLATICI: Abi, ödeme bekliyoruz.
+ANLATICI: Faturayı tekrar gönderir misin?
+ANLATICI: Bir de muhasebeci arıyor...
+ANLATICI: Arkadaş, bu telefon değil... bildiğin şirket!

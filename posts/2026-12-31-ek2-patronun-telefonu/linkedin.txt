@@ -1,0 +1,15 @@
+Bir işletme sahibinin telefonunu 10 saniyeliğine açsak ne görürüz?
+
+"Teklif ne oldu?", "Maaş ne zaman yatacak?", "Ödeme bekliyoruz.", "Faturayı tekrar gönderir misiniz?", "Evrakları gönderdiniz mi?"... Ve bunların hepsi aynı on saniyede.
+
+Bugünkü kısa videomuzda bu tanıdık sahneyi biraz mizahla canlandırdık. Karakterler kurgusal, ama pek çok KOBİ'de telefon fiilen şirketin merkezi hâline geliyor: teklifler mesajlarda, tahsilatlar hatırlatmalarda, faturalar e-postalarda dağılıyor.
+
+Bu dağınıklığı azaltmanın yolu, işin temel akışını tek bir yerde toplamak:
+
+1. Müşteri bilgileri ve geçmişi tek kayıtta.
+2. Teklifin durumu, onay bekleyen ve onaylanan teklifler tek listede.
+3. Satışlar ve ödemeler; tahsil edilen ve bekleyen tutarlar tek ekranda.
+
+Argist ile müşterilerinizi, tekliflerinizi, satışlarınızı ve ödemelerinizi tek yerden yönetebilirsiniz. Aylık 370 TL'den başlayan paketlerle 14 gün ücretsiz deneyebilirsiniz, kredi kartı gerekmez: https://argist.com
+
+İşletmeni tek yerden yönet.
