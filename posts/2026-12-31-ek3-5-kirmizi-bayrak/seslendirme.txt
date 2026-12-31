@@ -1,0 +1,16 @@
+Ek içerik 3 (kullanıcı isteğiyle, 31.12.2026) – "Şirketteki 5 kırmızı bayrak" sayacı – 23,1 sn – tek anlatıcı, döngülü kapanış
+Anlatıcı: ElevenLabs Roger (CwhRBWXzGAHq8TQ4Fs17), eleven_v4, tek parça; duraklamalar kurguda kısaltıldı, hızlandırma yok
+Yazı tipi: Inter · koyu #0E0E10 / açık #F4F4F0 / kırmızı #E5242B
+SFX: sahne kesmelerinde bas vuruşu, sayaçta bildirim sesi, alıntıda klavye tıkları, damga sesi, 5/5'te saat tıkırtısı (numpy ile sentez)
+
+0,0  ANLATICI: Şirketteki beş kırmızı bayrak. Say bakalım.
+2,8  ANLATICI: Bir. Bunu aslında sistemde tutmuyoruz...
+5,5  ANLATICI: İki. İzin günümü yazmadım ama...
+7,8  ANLATICI: Üç. Teklif Excel'de kaldı...
+9,9  ANLATICI: Dört. Şifreyi Ahmet biliyor. Ahmet izinde.
+13,1 ANLATICI: Beş. Fatura kesildi sanıyordum...
+15,3 ANLATICI: Beşte beş yaptıysan, şu an şirkette bir şey patlamak üzere.
+19,1 ANLATICI: Senin duyduğun en saçma cümle neydi? Altıncıyı yaz.
+22,8 Döngü: kapak karesine (5 / 5) sert kesme
+
+Sabitlenecek ilk yorum: Biz başlayalım: 6. "Onu WhatsApp grubunda konuşmuştuk ya..." 😅 Sıra sende, en çok hangisini duyuyorsun?
