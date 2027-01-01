@@ -1,0 +1,21 @@
+Abonelikle çalışan bir işletmede aynı tartışma her ay tekrar ediyorsa, sorun genellikle müşteride değil sözleşmededir.
+
+Örnek: Bir pilates stüdyosu sahibi, iptal ettiğini söyleyen üyeden yeni dönem ücreti çekildiği için şikâyet alıyor. Sözleşmeye bakınca otomatik yenilemenin ne zaman yapılacağı, iptalin hangi kanaldan ve kaç gün önce bildirileceği yazmıyor. Taraflar haklı olduğunu düşünüyor; kaybeden ise müşteri ilişkisi.
+
+Argist Blog'daki rehbere göre bir abonelik sözleşmesinde şu 7 madde net olmalı:
+
+1. Hizmet kapsamı ve sınırları: Pakete dahil olanlar ve ek ücretli olanlar, tercihen tabloyla.
+2. Ücretlendirme ve ödeme periyodu: Tutar, para birimi, sıklık ve ödeme gününün nasıl belirlendiği. "Her ayın aynı günü" ile "kayıttan itibaren 30 gün" arasındaki fark 28 ve 31 gün çeken aylarda ortaya çıkar.
+3. Otomatik yenileme ve iptal: Yenilemenin otomatik mi onaylı mı olduğu, iptal kanalı, bildirim süresi, iptal sonrası hizmetin dönem sonuna kadar sürüp sürmediği. En çok anlaşmazlık bu maddeden çıkıyor.
+4. Fiyat değişikliği ve bildirim: Hangi durumda artış yapılabileceği ve müşteriye kaç gün önceden bildirileceği.
+5. Cayma hakkı ve iade politikası: Hakkın ne zaman başladığı, hangi durumda kullanılamayacağı; iade politikasının yasal asgari şartların altında kalmaması.
+6. Veri kullanımı ve KVKK: Kişisel ve ödeme verilerinin işlenme amacı, saklama süresi ve paylaşım durumu.
+7. Uyuşmazlık çözümü: Önce yazılı bildirim gibi bir yol, ardından tüketici hakem heyeti veya yetkili mahkeme.
+
+Hızlı bir öz değerlendirme: 0-2 madde ciddi boşluk, 3-5 madde eksikli bir çerçeve, 6-7 madde sağlam bir sözleşme anlamına geliyor.
+
+Sözleşmenin bir de uygulama tarafı var. Argist Abonelik Yönetimi'nde her müşteri için ödeme periyodu ve tutar bir kez tanımlanır, fatura sözleşmedeki periyoda göre otomatik oluşur. İptal tek işlemle kayda geçer ve sonraki dönem için fatura kesilmez. Böylece sözleşmede yazan ile faturada olan birbirini tutar.
+
+Aylık 370 TL'den başlayan paketler, 14 gün ücretsiz deneme, kredi kartı gerekmez. Abonelik otomasyonu Kurumsal pakette yer alıyor.
+
+Rehberin tamamı: argist.com/blog/abonelik-sozlesmesi-nasil-hazirlanir-nelere-dikkat-edilmeli

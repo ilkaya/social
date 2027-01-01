@@ -1,0 +1,11 @@
+Blog tasarımı (carousel, 7 sayfa) – diyalog
+Karakterler (kurgusal): Gizem (kadın, pilates stüdyosu sahibi) ve Tolga (erkek, mali müşavir). Mekân: "nefes" pilates stüdyosu resepsiyonu, akşam.
+Kaynak blog: https://argist.com/blog/abonelik-sozlesmesi-nasil-hazirlanir-nelere-dikkat-edilmeli
+1 Gizem: Tolga abi, üye yine "iptal ettim, niye para çektiniz?" diyor! / Tolga: Sözleşmede yazıyor mu? Gel, şu 7 maddeye bakalım.
+2 Gizem: Pakette ne var, ne ek ücretli… hiç yazmadım. / Tolga: Tablo yap. Ödeme günü de net olsun: ayın 5'i mi, kayıttan 30 gün mü?
+3 Gizem: Asıl kavga hep iptalde çıkıyor zaten. / Tolga: Normal, anlaşmazlıkların çoğu buradan çıkar. Dördünü de yaz.
+4 Gizem: Ocakta zam var. Direkt yansıtsam olmaz mı? / Tolga: Kaç gün önce haber vereceğini yaz. Cayma ve iadeyi de.
+5 Gizem: Üyelerin telefonu, ödeme bilgisi… Onu da mı? / Tolga: Tabii. Bir de anlaşmazlıkta ilk adım ne, onu da yaz.
+6 Gizem: Peki yazdık diyelim, her ay takibi kim yapacak? / Tolga: Argist'te periyodu bir kez gir, faturalar otomatik oluşur. İptal tek işlem.
+7 Gizem: Tamam, sözleşmeyi bu akşam düzeltiyorum. / Tolga: Hadi kapatalım, çaylar soğudu.
+Yazı tipi: Sora. Ses yok (tasarım günü).
