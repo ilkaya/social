@@ -1,0 +1,38 @@
+Kahve dükkânı açarsan… (hikâye modu, 2 dk)
+Dış ses: Roger (ElevenLabs, eleven_v4). Karakterler konuşmaz: Ozan (kahve dükkânı sahibi), Elif (barista), 3 müşteri.
+Yazı tipi: Lexend. Arka plan müziği: sentezlenmiş yumuşak klavye.
+
+[0.1-2.9] Diyelim ki bir kahve dükkânı açmaya karar verdin.
+[3.4-5.8] Ne kadara mal olur, ne kadar kazandırır?
+[6.3-8.2] Gel, Ozan'ın hikâyesiyle bakalım.
+[8.9-10.2] Her şey yerle başlar.
+[10.7-12.7] Ozan tam 6 dükkân gezdi.
+[13.2-18.5] Aradığı şey basit: sabah işe gidenlerin önünden geçtiği, karşıdan görünen bir köşe.
+[19.0-26.0] Bir de altın kural var: kira, hedeflediğin cironun %15–20'sini geçerse kâr etmek zorlaşır.
+[26.6-32.5] Ozan kontratı imzalamadan önce belediyeye uğradı ve dükkânın ruhsata uygun olup olmadığını sordu.
+[33.1-34.5] Sonra hesap başladı.
+[35.1-44.6] 45 m²'lik küçük bir dükkân için depozito ve peşin kira, tadilat, espresso makinesi ve değirmen, mobilya, ruhsat ve ilk stok.
+[45.0-48.9] Toplam, 650 binden 1,5 milyon liraya kadar çıkabiliyor.
+[49.4-53.3] Üstüne, kenarda en az 3–6 aylık gider parası durmalı.
+[53.7-62.7] Her ay da ödenecekler var: kira, 2 çalışanın yaklaşık 82 bin liralık maliyeti, faturalar ve cironun üçte birine yakın hammadde.
+[63.2-64.1] Peki kazanç?
+[64.5-68.5] Büyük zincirlerde bir latte, 140 ile 310 lira arasında.
+[68.9-72.7] Bardağın içindeki malzeme ise fiyatın yalnızca beşte biri kadar.
+[73.2-75.1] Ama asıl mesele bardak sayısı.
+[75.5-80.7] Ortalama bir mahalle kahvecisi, günde 80–100 bardakla ancak giderlerini çıkarır.
+[81.1-83.5] Kâr, 120 bardaktan sonra başlar.
+[83.9-91.5] Her şey yolunda giderse net kâr %15–22 arası olur, yatırım da 18–30 ayda geri döner.
+[92.1-93.3] Günün bir ritmi var.
+[93.7-100.8] Sabah işe gidiş saatinde kuyruk olur, öğle arası bir kez daha hareketlenir, öğleden sonra dükkân sakinleşir.
+[101.2-103.9] Yazın sıcakta ise soğuk içecekler öne geçer.
+[104.4-107.2] Ozan'ın en çok vaktini alan şey ise kahve değil.
+[107.6-109.4] Kasa, stok ve hesaplar.
+[109.8-112.7] İşletmeniz için araçlar: argist.com
+[113.1-117.3] Aylık 370 TL'den başlayan fiyatlarla, 14 gün ücretsiz.
+
+Kaynaklar:
+https://netrestoran.com/blog/kafe-acma-maliyeti
+https://gastromimarlik.com/kahve-dukkani-acmak-karli-mi/
+https://www.karekod.org/blog/kahve-zincirlerinde-kahve-fiyatlari/
+https://lightspeedhq.com/blog/what-to-consider-when-choosing-a-coffee-shop-location
+https://www.drinkripples.com/blog/plan-ahead-to-stay-profitable-year-round-drinkripples/
