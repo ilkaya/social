@@ -1,0 +1,14 @@
+Hero reklam Reels – karakterli diyalog – 33,4 sn (30,8 sn ses + CTA + 1,5 sn sessiz kapanış)
+Mekân: veteriner kliniği resepsiyonu, cumartesi sabahı
+Onur (erkek, resepsiyon) – ElevenLabs Daniel (onwK4e9ZLuTAKqWW03F9), eleven_v4, tek çağrı
+Aslı (kadın, veteriner hekim, klinik sahibi) – ElevenLabs Matilda (XrExE9yKIg1WjnnlVkGX), eleven_v4, tek çağrı
+Hızlandırma yok, replikler arası 0,25 sn. Yazı tipi: Poppins.
+
+ONUR: Aslı hocam, telefon susmuyor. Herkes yarın aşıya yer var mı diye soruyor.
+ASLI: Defteri bırak. Hizmetler Argist'te tanımlı, bak.
+ONUR: Haa… Karma aşı, yirmi dakika. Fiyatı da yazıyor.
+ASLI: Randevu talebini müşteri portalından kendisi bırakıyor. Direkt önümüze düşüyor.
+ONUR: Pamuk'un sahibi bırakmış bile. Yarın on bir buçuk.
+ASLI: Satışta hizmeti listeden seç. Bağlı aşı stoktan kendi düşüyor.
+ONUR: Akşam dolabı tek tek saymak yok yani?
+ASLI: Yok. Hadi, sıradaki hasta geldi.
